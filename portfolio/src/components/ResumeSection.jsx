@@ -9,7 +9,7 @@ import {
 } from "react-icons/fa";
 
 export default function ResumeSection() {
-  const resumePdfPath = "/Aditya_Kumar_Resume.pdf";
+  const resumePdfPath = "/resume.pdf";
   const resumePreviewPath = "/resume_v3.png";
 
   return (
@@ -25,7 +25,7 @@ export default function ResumeSection() {
       <div className="resume-actions-bar">
         <a
           href={resumePdfPath}
-          download="Aditya_Kumar_Resume.pdf"
+          download="resume.pdf"
           className="btn-primary"
         >
           <FaFileDownload className="btn-icon" /> Download PDF Resume
