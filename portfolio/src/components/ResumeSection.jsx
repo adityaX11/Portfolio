@@ -10,7 +10,7 @@ import {
 
 export default function ResumeSection() {
   const resumePdfPath = "/resume.pdf";
-  const resumePreviewPath = "/resume_v3.png";
+  const resumePreviewPath = "/resume_v4.png";
 
   return (
     <article className="page-content">
@@ -72,7 +72,7 @@ export default function ResumeSection() {
           <div className="summary-item">
             <FaEnvelope className="check-icon" />
             <div>
-              <strong>Contact:</strong> adicpr1234@gmail.com • New Delhi, India • +91 6201922008
+              <strong>Contact:</strong> adityakumarsah4555@gmail.com • New Delhi, India • +91 62058 79741
             </div>
           </div>
         </div>

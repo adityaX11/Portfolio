@@ -149,8 +149,8 @@ export default function Contact() {
               <SiLeetcode /> LeetCode
             </a>
             <a
-              href="/Aditya_Kumar_Resume.pdf"
-              download="Aditya_Kumar_Resume.pdf"
+              href="/resume.pdf"
+              download="resume.pdf"
               className="social-pill glass-btn"
             >
               <FaFilePdf /> Resume (PDF)

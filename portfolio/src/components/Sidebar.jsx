@@ -136,8 +136,8 @@ export default function Sidebar({
               <SiLeetcode />
             </a>
             <a
-              href="/Aditya_Kumar_Resume.pdf"
-              download="Aditya_Kumar_Resume.pdf"
+              href="/resume.pdf"
+              download="resume.pdf"
               className="contact-icon-link"
               title="Download Resume (PDF)"
               aria-label="Download Resume"
