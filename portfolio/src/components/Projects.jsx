@@ -2,6 +2,37 @@ import { useState, useMemo } from "react";
 
 const projectsList = [
   {
+    id: "stocksense",
+    title: "StockSense – AI-Powered Inventory Management & Hybrid RAG Platform",
+    category: ["AI / ML", "Full-Stack Web"],
+    demo: "https://stock-sense-delta-dun.vercel.app/",
+    desc: "A full-stack inventory operations and business intelligence platform built as three independent services—a React 19 dashboard, a Node.js/Express API backend, and a Python/FastAPI AI & RAG microservice—backed by MongoDB Atlas and Atlas Vector Search. Beyond tracking products, warehouses, purchase orders, sales, transfers, and expiring batches, it lets businesses upload operational documents (PDF, DOCX, TXT, CSV) and query both their documented policies and real-time database through a single citation-backed AI assistant.",
+    highlights: [
+      "3-Service Architecture: Separates the React 19 dashboard, Node.js/Express.js REST API, and Python/FastAPI AI & RAG microservice with MongoDB Atlas, Cloudinary, and Docker.",
+      "Hybrid RAG Knowledge Base: Ingests PDF, DOCX, TXT, and CSV documents with automatic chunking, 384-dim embeddings, Atlas Vector Search, and Reciprocal Rank Fusion (semantic cosine + exact SKU/keyword search) returning verified page citations.",
+      "3-Mode AI Business Assistant: Combines Knowledge RAG (policy/contract Q&A), Inventory Assistant (validated read-only live MongoDB tool calling), and Smart Business Assistant (MOQ/PO rules + live stock reorder insights) powered by LangChain and Groq API.",
+      "Operations, Analytics & Multi-Tenant Security: Tracks multi-godown stock, atomic inter-godown transfers, GST sales, FEFO batch expiry, and 30-day revenue analytics with JWT auth, server-derived tenant isolation, RBAC (ADMIN / MANAGER / EMPLOYEE), and prompt-injection protection.",
+    ],
+    tech: [
+      "React 19",
+      "Node.js",
+      "Express.js",
+      "MongoDB Atlas",
+      "Atlas Vector Search",
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "Groq API",
+      "Hybrid RAG",
+      "Reciprocal Rank Fusion",
+      "384-dim Embeddings",
+      "Cloudinary",
+      "Docker",
+      "JWT & RBAC",
+      "Vercel",
+    ],
+  },
+  {
     id: "blogvite",
     title: "BlogVite",
     category: "Full-Stack Web",
@@ -148,7 +179,10 @@ export default function Projects() {
   const filteredProjects = useMemo(() => {
     return projectsList.filter((item) => {
       const matchesCategory =
-        activeCategory === "All" || item.category === activeCategory;
+        activeCategory === "All" ||
+        (Array.isArray(item.category)
+          ? item.category.includes(activeCategory)
+          : item.category === activeCategory);
       const matchesSearch =
         item.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
         item.desc.toLowerCase().includes(searchQuery.toLowerCase()) ||

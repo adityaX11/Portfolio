@@ -10,7 +10,7 @@ import {
 
 export default function ResumeSection() {
   const resumePdfPath = "/Aditya_Kumar_Resume.pdf";
-  const resumePreviewPath = "/resume_v2.png";
+  const resumePreviewPath = "/resume_v3.png";
 
   return (
     <article className="page-content">
@@ -54,25 +54,25 @@ export default function ResumeSection() {
           <div className="summary-item">
             <FaBriefcase className="check-icon" />
             <div>
-              <strong>Internship:</strong> ML &amp; Python Developer Intern at CantiLever (Jul 2025 – Aug 2025)
+              <strong>Internships:</strong> Full-Stack Intern at Enginow (Jun 2026 – Jul 2026) • ML &amp; Python Developer Intern at CantiLever (Jul 2025 – Aug 2025)
             </div>
           </div>
           <div className="summary-item">
             <FaCode className="check-icon" />
             <div>
-              <strong>Technical Stack:</strong> Python, C++, JavaScript, SQL, Scikit-Learn, Deep Learning (ANN, RNN, LSTM, Transformers), React, Node, Express, MongoDB
+              <strong>Technical Stack:</strong> Python, JavaScript, C++, SQL, Machine Learning, Deep Learning, NLP, LangChain, RAG, Vector Databases, React.js, Node.js, Express.js, FastAPI, MongoDB Atlas, Docker
             </div>
           </div>
           <div className="summary-item">
             <FaAward className="check-icon" />
             <div>
-              <strong>Achievements:</strong> 500+ LeetCode DSA Problems, Samsung Innovation Campus, NPTEL ML Certification
+              <strong>Certifications &amp; Achievements:</strong> 600+ LeetCode DSA Problems, Samsung Innovation Campus MAIT Delhi (Apr 2026), NPTEL (Intro to ML &amp; Deep Learning for NLP), IBM SkillsBuild AI Program, Oracle AI Foundations Associate
             </div>
           </div>
           <div className="summary-item">
             <FaEnvelope className="check-icon" />
             <div>
-              <strong>Contact:</strong> adityakumarsah4555@gmail.com • Delhi, India • +91 62058 79741
+              <strong>Contact:</strong> adicpr1234@gmail.com • New Delhi, India • +91 6201922008
             </div>
           </div>
         </div>

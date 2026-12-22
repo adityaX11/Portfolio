@@ -7,6 +7,37 @@ import {
 
 const experiences = [
   {
+    role: "Full-Stack Intern",
+    company: "Enginow",
+    companyUrl: "https://www.enginow.in/summer-internship/apply",
+    duration: "Jun 2026 – Jul 2026",
+    location: "Remote",
+    type: "Internship",
+    projectTitle:
+      "StockSense — AI-Powered Inventory Management Hybrid RAG Platform",
+    projectDemo: "https://stock-sense-delta-dun.vercel.app/",
+    description:
+      "During my internship at Enginow, I built StockSense — a full-stack inventory operations and business intelligence platform architected as three independent services (React 19 dashboard, Node.js/Express API, and Python/FastAPI AI & RAG microservice) backed by MongoDB Atlas and Atlas Vector Search.",
+    points: [
+      "Inventory Platform: Built a 3-service MERN + FastAPI platform for multi-godown stock tracking, GST sales, purchase orders, atomic inter-godown transfers, and batch expiry alerts.",
+      "Hybrid AI (RAG): Combined Atlas Vector Search with live MongoDB tool calling via LangChain and Groq API to answer queries across uploaded PDF, DOCX, TXT, and CSV documents and real-time inventory with verified page citations.",
+      "Implemented Reciprocal Rank Fusion (semantic cosine + exact SKU/keyword search) with 384-dim embeddings, Cloudinary storage, Dockerized services, and multi-tenant JWT/RBAC security.",
+    ],
+    tech: [
+      "React 19",
+      "Node.js",
+      "Express.js",
+      "MongoDB Atlas",
+      "Cloudinary",
+      "FastAPI",
+      "LangChain",
+      "Groq API",
+      "Atlas Vector Search",
+      "Hybrid RAG",
+      "Docker",
+    ],
+  },
+  {
     role: "Machine Learning & Python Developer Intern",
     company: "CantiLever",
     companyUrl: "https://cantilever.in/",
@@ -93,22 +124,26 @@ export default function Experience() {
                 </div>
 
                 <div className="callout-links">
-                  <a
-                    href={exp.projectDemo}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="callout-link live-link"
-                  >
-                    (Live Demo ↗)
-                  </a>
-                  <a
-                    href={exp.projectGithub}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="callout-link"
-                  >
-                    (GitHub)
-                  </a>
+                  {exp.projectDemo && (
+                    <a
+                      href={exp.projectDemo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="callout-link live-link"
+                    >
+                      (Live Demo ↗)
+                    </a>
+                  )}
+                  {exp.projectGithub && (
+                    <a
+                      href={exp.projectGithub}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="callout-link"
+                    >
+                      (GitHub)
+                    </a>
+                  )}
                 </div>
               </div>
               <p className="exp-desc">{exp.description}</p>
